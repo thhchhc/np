@@ -1,0 +1,289 @@
+.pinacle-login .login-container {
+	background-image:
+	url(../images/banner.svg);
+	background-repeat: no-repeat;
+	background-position: center;
+	background-size: cover;
+}
+
+.pinacle-login a {
+	border-bottom: 1px solid #0068AC;
+}
+
+.pinacle-login p {
+    margin-top: 0;
+    margin-bottom: 0;
+    margin-inline-end: 1.2px;
+}
+
+.pinacle-login .login-container .login-form {
+	padding: 20px;
+	box-sizing: border-box;
+	min-height: 527px;
+	border: 1px solid #F5F5F5;
+	background-color: #FFFFFF;
+	border-radius: 4px;
+	box-shadow: 0 1px 6px 6px rgb(66 66 66/ 16%), 0 1px 1px 0
+		rgb(66 66 66/ 8%);
+}
+
+.pinacle-login .login-container .login-form .login-heading {
+	height: 26px;
+	color: #222222;
+	font-size: 20px;
+	font-weight: 500;
+	letter-spacing: 0;
+	line-height: 26px;
+	margin-bottom: 0px;
+	margin-top: 0;
+}
+
+.pinacle-login .login-container .alerts-error-container {
+	position: relative;
+	width: 100%;
+	display: none;
+	align-content: space-around;
+	box-sizing: border-box;
+	align-items: baseline;
+	padding: 10px;
+	border: 1px solid rgba(206, 0, 0, 0.2);
+	border-radius: 4px;
+	background-color: rgba(206, 0, 0, 0.1);
+}
+
+.pinacle-login .login-container .alerts-error-container button {
+	background-color: transparent;
+	background-repeat: no-repeat;
+	border: none;
+	position: absolute;
+	top: 7px;
+	right: 8px;
+	cursor: pointer;
+	overflow: hidden;
+}
+
+.pinacle-login .login-container .alerts-error-container.show-error {
+  display: block;
+}
+
+.pinacle-login .mr-top-40 {
+  margin-top: 40px;
+}
+
+.pinacle-login .login-container .alert-text a {
+	text-decoration: underline;
+	border-bottom: none;
+	color: #222222;
+	margin: 0;
+	font-size: 16px;
+	letter-spacing: 0;
+	line-height: 20px;
+}
+
+.pinacle-login .login-container .hidden-alert-text {
+    display: none;
+}
+
+
+.pinacle-login .login-container form .btn-col {
+	display: flex;
+	justify-content: flex-end;
+}
+
+.pinacle-login .login-container .row {
+	display: flex;
+	flex-wrap: wrap;
+	flex-direction: column-reverse;
+}
+
+.pinacle-login .col-md-8 {
+	position: relative;
+	width: 100%;
+	padding-bottom: 20px;
+}
+
+.pinacle-login .col-md-4 {
+	position: relative;
+	width: 100%;
+	padding-bottom: 20px;
+}
+
+.pinacle-login .login-container {
+	padding: 20px;
+}
+
+.pinacle-login label {
+   color: #5D5A5A !important;
+   font-size: 16px;
+   letter-spacing: 0;
+   line-height: 20px;
+}
+
+.pinacle-login .user-input-wrp {
+	position: relative;
+	margin-top: 40px;
+}
+
+.align {
+	right: 12px;
+	top: 25%;
+}
+
+.custom-eye-icon-visible {
+	background-image: url('../images/eye_off.svg');
+}
+
+.custom-eye-icon-visible-off {
+	background-image: url('../images/eye.svg');
+}
+
+.pinacle-login .user-input-wrp label, .user-input-wrp input {
+	transition: all 0.2s;
+	transition-timing-function: ease;
+	transition-timing-function: cubic-bezier(0.25, 0.1, 0.25, 1);
+}
+
+.user-input-wrp input:focus + label,.user-input-wrp input:not(:placeholder-shown) + label{
+  opacity:1;
+  transform: scale(.9) translateY(-100%) translateX(-10px);
+  color:#000;
+}
+.user-input-wrp input:focus{
+  border-bottom:1px solid #0068AC !important;
+  outline-color: #000;
+}
+
+.pinacle-login .user-input-wrp .inputText {
+	width: 100%;
+	outline: none;
+	border: none;
+	border-bottom: 1px solid #222222;
+	box-shadow: none !important;
+	color: #5D5A5A;
+	font-size: 16px;
+	font-weight: 500;
+	letter-spacing: 0;
+	line-height: 20px;
+}
+
+.pinacle-login .user-input-wrp input:focus ~ .floating-label {
+  left: 5px !important;
+  font-size: 13px !important;
+}
+.pinacle-login .user-input-wrp input:not(:placeholder-shown) + .floating-label {
+  left: 5px !important;
+  font-size: 13px !important;
+}
+
+.pinacle-login .user-input-wrp .floating-label {
+  position: absolute;
+  pointer-events: none;
+  top: 18px;
+  left: 0px;
+  transition: 0.2s ease all;
+}
+.pinacle-login .user-input-wrp.show-error input:focus ~ .floating-label,
+.pinacle-login .user-input-wrp.show-error input:not(:focus):valid ~ .floating-label
+{
+  color: #CE0000 !important;
+}
+.pinacle-login .user-input-wrp input:focus ~ .floating-label,
+.pinacle-login .user-input-wrp input:not(:focus):valid ~ .floating-label{
+  top: 0px;
+  left:0px;
+  font-size: 16px;
+  color: #5D5A5A;
+  opacity: 1;
+}
+
+.pinacle-login .text-danger, .pinacle-login .error-text {
+	color: #CE0000;
+	font-size: 12px;
+	letter-spacing: 0;
+	line-height: 15px;
+}
+
+.pinacle-login .error-text {
+	display: none;
+	margin-top: 5px;
+}
+
+.pinacle-login .show-error .error-text  {
+	display: block;
+}
+
+.pinacle-login form .form-link {
+	color: #0068AC;
+	border-bottom: 1px solid #0068AC;
+	font-size: 12px;
+	line-height: 15px;
+}
+
+.pinacle-login form .form-link:focus {
+	outline: none !important;
+	border: 1px solid #000 !important;
+}
+
+
+.pinacle-login form input[type="submit"].login-button {
+  margin-top: 80px;
+  height: 38px;
+  width: 149.49px;
+  color: #FFFFFF;
+  border: none;
+  outline: none;
+  font-size: 16px;
+  font-weight: 500;
+  letter-spacing: 0;
+  text-align: center;
+  border-radius: 4px;
+  background-color: #0068AC;
+  box-shadow: 0 1px 3px 1px rgb(66 66 66 / 16%), 0 1px 1px 0 rgb(66 66 66 / 8%);
+}
+
+.login-container .login-form .login-button:focus, .login-container .login-form .login-button:hover {
+  background-color: #01416b;
+}
+.login-success{
+	background-color: grey !important;
+}
+@media ( min-width : 768px) {
+	.pinacle-login .hide-md {
+		display: none;
+	}
+	.pinacle-login .login-container .imgBlock {
+		height: 280px;
+	}
+	.pinacle-login .login-container {
+		padding: 40px;
+		width: 100% !important;
+	}
+	.pinacle-login .pr-10 {
+		padding-right: 10px;
+	}
+	.pinacle-login .pl-10 {
+		padding-left: 10px;
+	}
+	.pinacle-login .pl-20 {
+		padding-left: 20px;
+	}
+
+	.pinacle-login .col-md-8 {
+		-webkit-box-flex: 0;
+		-ms-flex: 0 0 66.666667%;
+		flex: 0 0 66.666667%;
+		max-width: 66.666667%;
+	}
+	.pinacle-login .col-md-4 {
+		-webkit-box-flex: 0;
+		-ms-flex: 0 0 33.333333%;
+		flex: 0 0 33.333333%;
+		max-width: 33.333333%;
+	}
+	.pinacle-login .col-md-6 {
+		-webkit-box-flex: 0;
+		-ms-flex: 0 0 50%;
+		flex: 0 0 50%;
+		max-width: 50%;
+	}
+}

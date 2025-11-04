@@ -1,0 +1,53 @@
+@import url( "../../../service/js/css/fonts.css" );
+
+* {
+  box-sizing: border-box;
+  font-family: "PNC Brand";
+}
+
+body {
+  margin: 0px;
+  box-sizing: border-box;
+}
+
+@media (min-width: 576px) {
+  /* tab md*/
+  .pinacle-login .footer-container .footer-content .footer-content-block div {
+    margin-bottom: 20px;
+  }
+
+}
+
+.pinacle-login button {
+  font-size: 16px;
+  background: #fff;
+  outline: none;
+  border: none;
+  color: #0068AC;
+  cursor: pointer;
+}
+
+.pinacle-login input[type="submit"] {
+  cursor: pointer;
+}
+
+
+.pinacle-login label {
+  color: #5D5A5A !important;
+    font-size: 16px;
+    letter-spacing: 0;
+    line-height: 20px;
+}
+.pinacle-login h2 {
+  color: #222222;
+  font-size: 16px;
+  font-weight: bold;
+  line-height: 18px;
+  padding: 0;
+  margin: 0;
+}
+.pinacle-login a {
+  color: #0068AC;
+  cursor: pointer;
+  text-decoration: none;
+}

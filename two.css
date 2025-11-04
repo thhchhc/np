@@ -1,0 +1,241 @@
+.pinacle-login .login-container .badge-item {
+	border: 1px solid #F5F5F5;
+	border-radius: 4px;
+	box-shadow: 0 1px 5px 2px rgb(66 66 66/ 16%), 0 1px 1px 0
+		rgb(66 66 66/ 8%);
+	background-color: #FFFFFF;
+	padding: 25px 20px;
+	height: 100%;
+}
+
+.pinacle-login .login-container .badge-item .badge-content {
+	display: flex;
+	align-items: center;
+}
+
+.pinacle-login .login-container .badge-item .badge-content span {
+	color: #222222;
+	font-size: 16px;	
+	line-height: 21px;
+}
+
+.pinacle-login .login-container .badge-item .badge-content .badge-text-content
+	{
+	margin-left: 20px;
+}
+
+.pinacle-login .login-container .badge-item .badge-content .badge-text-content a
+	{
+	margin-left: 5px;
+}
+
+.pinacle-login .login-container .row {
+	display: flex;
+	flex-wrap: wrap;
+	flex-direction: row;
+}
+
+.pinacle-login .fade {
+	animation-name: fade;
+	animation-duration: 1.5s;
+}
+
+.pinacle-login .col-md-6 {
+	position: relative;
+	width: 100%;
+	padding-bottom: 20px;
+}
+
+.pinacle-login .pr-20 {
+	padding-right: 20px;
+}
+
+.pinacle-login .banner {
+  min-height: 190px;
+  background-color: #ffffff;
+  color: #ffffff;
+  border: 1px solid #fff;
+}
+
+.pinacle-login .col-md-8 .sr-only{
+  width: 1px;
+  overflow: hidden;
+  position: absolute;
+
+}
+
+.pinacle-login .banner .carousel-block {
+  min-height: 190px;
+  align-items: center;
+  margin: 0;
+  display: flex;
+}
+.pinacle-login .banner .carousel-block.text-right {
+  min-height: 190px;
+  align-items: center;
+  margin: 0;
+  justify-content: space-between;
+  display: flex;
+}
+
+.pinacle-login .banner .carousel-block .carousel-text-block {
+  height: 100%;
+  padding: 0 22px;
+}
+
+.pinacle-login .banner .carousel-block .carousel-text-block h2 {
+	  color: #0068AC;
+	  font-size: 30px;
+	  font-weight: 500;
+	  letter-spacing: 0;
+	  line-height: 38px;
+	  margin: 0;
+	  text-transform: uppercase;
+}
+.pinacle-login .banner .carousel-block .carousel-text-block .sec-text {
+	  color: #171717;
+	  font-size: 18px;
+	  letter-spacing: 0;
+	  margin: 10px 0;
+	  line-height: 20px;
+}
+.pinacle-login .banner .carousel-block .carousel-text-block .btn {
+	  text-transform: uppercase;
+	  display: flex;
+	  font-size: 12.63px;
+	  font-weight: 500;
+	  width: 146px;
+	  border-radius: 3.16px;
+	  background-color: #00518A;
+	  justify-content: center;
+	  align-items: center;
+	  height: 30px;
+	  letter-spacing: 0;
+	  color: #ffffff;
+	  line-height: 30px;
+	  text-align: center;
+	  border: 1px solid #f5f5f5;
+}
+.pinacle-login .banner .carousel-block .carousel-text-block .btn:focus {
+  	border: 2px solid #ffffff;
+}
+
+.pinacle-login .carousel .carousel-indicators {
+  margin-top: 20px;
+  position: initial;
+  margin-left: 0px; 
+  justify-content: left;
+}
+.pinacle-login .carousel .carousel-indicators li {
+  display: contents;
+  height: 15px;
+  width: 15px;
+  border-radius: 50%;
+  box-sizing: content-box;
+  flex: 0 1 auto;
+  margin-right: 3px;
+  margin-left: 3px;
+  text-indent: -999px;
+  box-shadow: none;
+  cursor: pointer;
+  background-color: transparent;
+  background-clip: padding-box;
+  border-top: 10px solid transparent;
+  border-bottom: 10px solid transparent;
+  opacity: 1;
+  transition: opacity 0.6s ease;
+  outline: none;
+  border: 1px solid #fff;
+  padding: 0;
+}
+.pinacle-login .carousel .carousel-indicators li:focus {
+  background-color: #fff;
+  border: 1px solid #000 !important;
+  opacity: 0.6;
+}
+.pinacle-login .carousel .carousel-indicators .active {
+  background-color: #ffffff;
+}
+
+.pinacle-login .carousel .carousel-indicators button {
+  height: 15px;
+  width: 15px;
+  border-radius: 50%;
+  box-sizing: content-box;
+  flex: 0 1 auto;
+  margin-right: 3px;
+  margin-left: 3px;
+  text-indent: -999px;
+  box-shadow: none;
+  cursor: pointer;
+  background-color: transparent;
+  background-clip: padding-box;
+  border-top: 10px solid transparent;
+  border-bottom: 10px solid transparent;
+  opacity: 1;
+  transition: opacity 0.6s ease;
+  outline: none;
+  border: 1px solid #fff;
+  padding: 0;
+}
+.pinacle-login .carousel .carousel-indicators button:focus {
+  background-color: #fff;
+  border: 1px solid #000 !important;
+  opacity: 0.6;
+}
+.pinacle-login .carousel .carousel-indicators .active button {
+  background-color: #fff;
+  opacity: 1 !important;
+}
+.pinacle-login .login-container .subheading {
+  font-size: 20px;
+  font-weight: 500;
+  border-bottom: none;
+  margin-top: 0px;
+  margin-bottom: 5px;
+  line-height: 26px;
+  padding: 5px 10px 10px 10px;
+  
+}
+
+.pinacle-login .login-container .security-container {
+	border: 1px solid #F5F5F5;
+	border-radius: 4px;
+	box-shadow: 0 1px 5px 2px rgb(66 66 66/ 16%), 0 1px 1px 0
+		rgb(66 66 66/ 8%);
+	background-color: #FFFFFF;
+	padding: 20px 20px 10px 2px;
+	margin-top: 30px;
+}
+
+.pinacle-login .login-container .security-container .security-header {
+	display: block;
+    list-style: none;
+    font-size: 18px;
+    text-align: left;
+    line-height: 45px;
+    letter-spacing: normal;
+	padding: 10px 20px 20px 20px;
+}
+
+.pinacle-login .login-container .security-container .security-content {
+	display: flex;
+}
+
+
+.pinacle-login .login-container .security-shield {
+	flex: auto;
+	padding-left: 20px;
+}
+
+.shield-img {
+  	width: 40px;
+}
+
+
+.pinacle-login .login-container .security-text {
+    padding: 5px 10px 10px 10px;
+    line-height: 21px;
+}
+
+

@@ -1,0 +1,206 @@
+@media (min-width: 576px) {
+  /* tab md*/
+  .pinacle-login .hide-sm {
+    display: none;
+  }
+
+}
+
+.pinacle-login header {
+  box-shadow: 0 1px 7px 10px rgba(66, 66, 66, 0.16), 0 1px 5px 1px rgba(66, 66, 66, 0.08);
+  position: relative;
+}
+.pinacle-login .header-container {
+  display: flex;
+  height: 70px;
+  margin: 0 auto;
+  width: 100% !important;
+  padding: 0 20px;
+  justify-content: space-between;
+  align-items: center;
+}
+.pinacle-login .header-container h1 {
+  margin-bottom: 0px !important;
+}
+.pinacle-login .header-container .logo {
+  width: auto;
+}
+
+.pinacle-login .header-container a {
+  border-bottom: none;
+ 
+}
+
+.pinacle-login .show {
+  display: block !important;
+}
+.pinacle-login .dropdown {
+  position: relative;
+  display: inline-block;
+}
+.pinacle-login .dropdown .dropdown-toggle {
+  display: flex !important;
+  align-items: center;
+  cursor: pointer;
+}
+.pinacle-login .dropdown .dropdown-toggle img {
+  padding: 5px;
+}
+.pinacle-login .main-dropdown-menu {
+  display: none;
+  position: absolute;
+  background-color: white;
+  right: 0;
+  border: 1px solid #D8D8D8;
+  border-radius: 5px;
+  background-color: #FFFFFF;
+  z-index: 1;
+}
+.pinacle-login .header-container .dropBtn::after {
+  display: none;
+}
+.pinacle-login .header-container .dropBtn,
+.pinacle-login .header-container .dropBtn:focus-visible,
+.pinacle-login .header-container .dropBtn:active,
+.pinacle-login .header-container .dropBtn:hover {
+  background: #fff;
+  outline: none;
+  border: none;
+  margin-left: 4px;
+  color: #0068AC;
+  box-shadow: none;
+  padding-right: 16px;
+  box-shadow: none;
+}
+
+.pinacle-login .header-container .menu-tools {
+  display: flex;
+  align-items: center;
+  
+}
+
+.hide-div{
+	display: none;
+}
+
+.pinacle-login .header-container .dropBtn:focus-visible {
+  border: 1px solid #000 !important;
+  box-shadow: none !important;
+}
+
+.pinacle-login .header-container .main-dropdown-menu {
+  color: #0068AC;
+  padding: 10px 15px;
+  text-align: left;
+  min-width: 323px;
+}
+.pinacle-login .header-container .language .main-dropdown-menu {
+ width: auto;
+ min-width: auto;
+}
+.pinacle-login .header-container .main-dropdown-menu .custArrow {
+  position: absolute;
+  height: 12px;
+  width: 12px;
+  background-color: #fff;
+  top: 0;
+  right: 10px;
+  border-left: 1px solid rgba(0, 0, 0, 0.12);
+  border-top: 1px solid rgba(0, 0, 0, 0.12);
+  transform: translate(-50%, -50%) rotate(45deg);
+  text-decoration: none;
+}
+
+.pinacle-login .header-container .dropdown-item {
+   display: block;
+    list-style: none;
+    font-size: 18px;
+    text-align: left;
+    border-bottom: 1px solid #d3d3d3;
+    line-height: 45px;
+    color: #0068AC;
+    letter-spacing: normal;
+    padding: 0px;
+ 
+}
+.pinacle-login .header-container button.dropdown-item {
+  background: #fff;
+  outline: none;
+  border: none;
+  border-bottom: 1px solid #d3d3d3;
+}
+.pinacle-login .header-container .dropdown-item:hover,
+.pinacle-login .header-container .dropdown-item:active,
+.pinacle-login .header-container .dropdown-item:focus-visible {
+  background-color: #fff;
+  color: #0068AC;
+}
+.pinacle-login .header-container .dropdown-item:active,
+.pinacle-login .header-container .dropdown-item:focus-visible {
+  outline: none !important;
+  border: 1px solid #000 !important;
+}
+
+.pinacle-login .header-container .dropdown-item.main-title {
+  font-size: 22px;
+  font-weight: 500;
+  border-bottom: none;
+  margin-top: 0px;
+  margin-bottom: 5px;
+  
+}
+
+.pinacle-login .header-container .main-dropdown-menu .dropdown-item.separator {
+
+	border-bottom: 1px solid #d3d3d3;
+}
+
+.pinacle-login .header-container .main-dropdown-menu .dropdown-item.no-separator {
+
+	border-bottom: none;
+}
+
+/* .pinacle-login .header-container .main-dropdown-menu .dropdown-item:last-child {
+  border-bottom: none;
+} */
+
+.pinacle-login .header-container .dropdown-item.second-title {
+  margin-top: 22px;
+  font-size: 18px;
+  font-size: 14px;
+  margin-top: 12px;
+  border-bottom: none;
+  font-size: 14px;
+}
+.pinacle-login .header-container a.dropdown-item.second-title {
+  border-bottom: none;
+  margin-top: 0px;
+  display: flex;
+  align-items: center;
+  font-size: 18px;
+  line-height: 0px;
+  margin-bottom: 10px;
+}
+.fdic-container {
+    color: #FFFFFF;
+    height: 30px;
+    display: none;
+    place-items: center;
+    border-bottom-color: white;
+    border-bottom-width: thick;
+    margin-bottom: 1px;
+    background-color: #00436C;
+}
+
+.pinacle-login .header-container a.dropdown-item.second-title img {
+  margin-right: 8px;
+}
+.pinacle-login .header-container .main-dropdown-menu .dropdown-list a:focus {
+  outline: none !important;
+  border: 1px solid #000 !important;
+}
+
+.hdr-pinacle-logo {
+  margin: 5px 0px 5px 5px;
+  border: none;
+}

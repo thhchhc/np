@@ -1,0 +1,98 @@
+footer.pinacle-login.sticky {
+	position: fixed;
+	left: 0;
+	bottom: 0;
+	width: 100%;
+	color: white;
+	text-align: center;
+	text-align: left;
+}
+
+.pinacle-login .footer-container {
+	display: flex;
+	margin: 0 auto;
+	padding: 20px;
+	width: 100%;
+	background-color: #2D3943;
+	align-items: center;
+}
+
+.pinacle-login .footer-container .footer-content {
+	color: #FFFFFF;
+	width: 100%;
+	margin: 0 auto;
+	font-size: 14px;
+	letter-spacing: 0;
+}
+
+.pinacle-login .footer-container .footer-content p {
+	margin: 0;
+}
+
+.pinacle-login .footer-container .footer-content a {
+	color: #FFFFFF;
+	border-bottom: 1px solid #ffffff;
+	text-decoration: none;
+}
+
+.pinacle-login .footer-container .footer-content .footer-content-block {
+	display: block;
+	align-items: center;
+}
+
+.pinacle-login .footer-container .footer-content a:focus-visible {
+	outline: none !important;
+	border: 1px solid #fff !important;
+}
+
+@media ( max-width : 576px) {
+	/* mobile sm*/
+	.pinacle-login .hide-xs {
+		display: none;
+	}
+	.pinacle-login .footer-container .footer-content .links-block {
+		display: flex;
+		flex-direction: column;
+		align-items: center;
+	}
+	.pinacle-login .footer-container .footer-content .links-block a {
+		margin-bottom: 20px;
+		width: fit-content;
+		text-align: center;
+	}
+	.pinacle-login .cpy-right-block {
+		margin-bottom: 20px;
+	}
+}
+
+@media ( min-width : 576px) {
+	/* tab md*/
+	.pinacle-login .hide-sm {
+		display: none;
+	}
+	.pinacle-login .footer-container .footer-content .footer-content-block div {
+		margin-bottom: 20px;
+	}
+}
+
+@media ( min-width : 768px) {
+	/* Large devices (desktops, 992px and up) */
+	.pinacle-login .footer-container .footer-content .footer-content-block {
+		display: flex;
+		align-items: center;
+		margin-bottom: 20px;
+	}
+	.pinacle-login .footer-container .footer-content a {
+		margin: 0 10px;
+	}
+	.pinacle-login .footer-container {
+		padding: 40px;
+	}
+	.pinacle-login .footer-container .footer-content .footer-content-block div {
+		margin-bottom: 0px;
+	}
+	.pinacle-login .cpy-right-block .pipe {
+		margin-left: 8px;
+		display: inline-block;
+	}
+}
